@@ -2,7 +2,7 @@
 title: "One new question used to touch every layer"
 date: 2021-03-25
 draft: true
-tags: ["architecture", "forms"]
+tags: ["architecture"]
 summary: "How we moved the questions on our regulated forms out of the web code and into data, and the catch that came with it."
 ---
 
@@ -22,7 +22,7 @@ A wording change stopped being a release. I think, that alone paid for the work.
 
 The catch came quickly. Our forms now depended on somebody else's service at runtime.
 
-[? Was there an incident, or did we see it coming? One sentence on that goes here.]
+This needs to be refined.[? Was there an incident, or did we see it coming? One sentence on that goes here.]
 
 So this month we made the gateway cache the questions at build time and refresh them in the background. A slow or missing answer from the tool doesn't stop a user anymore.
 

@@ -6,7 +6,7 @@ tags: ["architecture", "decisions"]
 summary: "In 2019 a team picked the middle option of three. The new platform launched in March 2020, and the first week told us what nobody had measured."
 ---
 
-In February 2019, there were three options on the table for a platform its users were not happy with.
+In February 2019, our team handed over some code that needs to be refactored quite a bit. There were three options on the table for a platform its users were not happy with.
 
 1. Refactor the current front end.
 2. Replace the front end and modify the backend.
